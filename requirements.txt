@@ -1,0 +1,12 @@
+python-dotenv
+
+langchain
+langchain-core
+langchain-text-splitters
+langchain-groq
+langchain-chroma
+
+chromadb
+pypdf
+python-docx
+reportlab
